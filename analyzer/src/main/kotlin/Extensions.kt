@@ -113,20 +113,26 @@ fun OrtResult.withResolvedScopes(): OrtResult =
  */
 fun AnalyzerResult.withResolvedScopes(): AnalyzerResult =
     if (dependencyGraphs.isNotEmpty()) {
-        // TODO: Relax the implied assumption that there is only one enabled package manager per project type.
-        val projectTypeToManagerName = PackageManagerFactory.ALL.map { (name, factory) ->
+        val projectTypeToManagerNames = PackageManagerFactory.ALL.map { (name, factory) ->
             val manager = factory.create(PluginConfig.EMPTY)
             manager.projectType to name
-        }.toMap()
+        }.groupBy({ it.first }, { it.second })
 
         copy(
-            projects = projects.mapTo(mutableSetOf()) {
-                val managerName = projectTypeToManagerName[it.id.type]
+            projects = projects.mapTo(mutableSetOf()) { project ->
+                val graphs = projectTypeToManagerNames[project.id.type].orEmpty().mapNotNull { dependencyGraphs[it] }
                     // Note: This fallback should only ever be reached from test code that has no package managers in
                     // the classpath and uses fake dependency graph map keys based on the project type.
-                    ?: it.id.type
+                    .ifEmpty { listOfNotNull(dependencyGraphs[project.id.type]) }
 
-                it.withResolvedScopes(dependencyGraphs[managerName])
+                val qualifiedScopeNames = project.scopeNames.orEmpty().map {
+                    DependencyGraph.qualifyScope(project.id, it)
+                }
+
+                val graph = graphs.find { graph -> qualifiedScopeNames.any { it in graph.scopes } }
+                    ?: graphs.firstOrNull()
+
+                project.withResolvedScopes(graph)
             },
             dependencyGraphs = emptyMap()
         )

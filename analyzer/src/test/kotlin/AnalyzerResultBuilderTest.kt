@@ -281,6 +281,36 @@ class AnalyzerResultBuilderTest : WordSpec() {
                     }
                 }
             }
+
+            "resolve the dependency information of projects that only differ in type from their own graphs" {
+                val projectA = Project.EMPTY.copy(
+                    id = Identifier("type-a", "namespace", "project", "version"),
+                    scopeDependencies = null,
+                    scopeNames = setOf("scope")
+                )
+                val projectB = projectA.copy(id = projectA.id.copy(type = "type-b"))
+                val packageA = Identifier("type-a", "namespace", "package-a", "version")
+                val packageB = Identifier("type-b", "namespace", "package-b", "version")
+
+                fun graphOf(packageId: Identifier) =
+                    DependencyGraph(
+                        packages = listOf(packageId),
+                        scopes = mapOf(
+                            DependencyGraph.qualifyScope(projectA.id, "scope") to listOf(RootDependencyIndex(0))
+                        ),
+                        nodes = listOf(DependencyGraphNode(0))
+                    )
+
+                val analyzerResult = AnalyzerResult(
+                    projects = setOf(projectA, projectB),
+                    packages = emptySet(),
+                    dependencyGraphs = mapOf("type-b" to graphOf(packageB), "type-a" to graphOf(packageA))
+                )
+
+                analyzerResult.withResolvedScopes().projects.associate { project ->
+                    project.id.type to project.scopes.flatMap { scope -> scope.dependencies.map { it.id } }
+                } shouldBe mapOf("type-a" to listOf(packageA), "type-b" to listOf(packageB))
+            }
         }
 
         "AnalyzerResultBuilder" should {
