@@ -1,0 +1,847 @@
+---
+projects:
+- id: "SBT:org.ossreviewtoolkit:app_2.13:1.0.0"
+  definition_file_path: "plugins/package-managers/sbt/src/funTest/assets/projects/synthetic/multi-module-sbt1/app/build.sbt"
+  declared_licenses: []
+  declared_licenses_processed: {}
+  vcs:
+    type: ""
+    url: ""
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "<REPLACE_VCS_PROCESSED_URL>"
+    revision: "<REPLACE_VCS_REVISION>"
+    path: "plugins/package-managers/sbt/src/funTest/assets/projects/synthetic/multi-module-sbt1/app"
+  description: "app"
+  homepage_url: ""
+  scopes:
+  - name: "compile"
+    dependencies:
+    - id: "Maven:com.typesafe:config:1.4.3"
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "SBT:org.ossreviewtoolkit:core_2.13:1.0.0"
+      linkage: "PROJECT_DYNAMIC"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.module:jackson-module-scala_2.13:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+          dependencies:
+          - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+          - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+        - id: "Maven:org.scala-lang:scala-library:2.13.16"
+      - id: "Maven:org.scala-lang:scala-library:2.13.16"
+  - name: "runtime"
+    dependencies:
+    - id: "Maven:com.typesafe:config:1.4.3"
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "SBT:org.ossreviewtoolkit:core_2.13:1.0.0"
+      linkage: "PROJECT_DYNAMIC"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.module:jackson-module-scala_2.13:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+          dependencies:
+          - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+          - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+        - id: "Maven:org.scala-lang:scala-library:2.13.16"
+      - id: "Maven:org.scala-lang:scala-library:2.13.16"
+  - name: "test"
+    dependencies:
+    - id: "Maven:com.typesafe:config:1.4.3"
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "SBT:org.ossreviewtoolkit:core_2.13:1.0.0"
+      linkage: "PROJECT_DYNAMIC"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.module:jackson-module-scala_2.13:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+          dependencies:
+          - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+          - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+        - id: "Maven:org.scala-lang:scala-library:2.13.16"
+      - id: "Maven:org.scala-lang:scala-library:2.13.16"
+      - id: "Maven:org.scalameta:munit_2.13:1.0.0"
+        dependencies:
+        - id: "Maven:junit:junit:4.13.2"
+          dependencies:
+          - id: "Maven:org.hamcrest:hamcrest-core:1.3"
+        - id: "Maven:org.scala-lang:scala-library:2.13.16"
+        - id: "Maven:org.scalameta:junit-interface:1.0.0"
+          dependencies:
+          - id: "Maven:junit:junit:4.13.2"
+            dependencies:
+            - id: "Maven:org.hamcrest:hamcrest-core:1.3"
+          - id: "Maven:org.scala-sbt:test-interface:1.0"
+        - id: "Maven:org.scalameta:munit-diff_2.13:1.0.0"
+          dependencies:
+          - id: "Maven:org.scala-lang:scala-library:2.13.16"
+      - id: "Maven:org.slf4j:slf4j-log4j12:2.0.9"
+        dependencies:
+        - id: "Maven:org.slf4j:slf4j-reload4j:2.0.9"
+          dependencies:
+          - id: "Maven:ch.qos.reload4j:reload4j:1.2.22"
+          - id: "Maven:org.slf4j:slf4j-api:2.0.9"
+- id: "SBT:org.ossreviewtoolkit:core_2.13:1.0.0"
+  definition_file_path: "plugins/package-managers/sbt/src/funTest/assets/projects/synthetic/multi-module-sbt1/core/build.sbt"
+  declared_licenses: []
+  declared_licenses_processed: {}
+  vcs:
+    type: ""
+    url: ""
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "<REPLACE_VCS_PROCESSED_URL>"
+    revision: "<REPLACE_VCS_REVISION>"
+    path: "plugins/package-managers/sbt/src/funTest/assets/projects/synthetic/multi-module-sbt1/core"
+  description: "core"
+  homepage_url: ""
+  scopes:
+  - name: "compile"
+    dependencies:
+    - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+    - id: "Maven:com.fasterxml.jackson.module:jackson-module-scala_2.13:2.15.0"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+  - name: "provided"
+    dependencies:
+    - id: "Maven:javax.servlet:javax.servlet-api:4.0.1"
+  - name: "runtime"
+    dependencies:
+    - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+    - id: "Maven:com.fasterxml.jackson.module:jackson-module-scala_2.13:2.15.0"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "Maven:org.slf4j:slf4j-log4j12:2.0.9"
+      dependencies:
+      - id: "Maven:org.slf4j:slf4j-reload4j:2.0.9"
+        dependencies:
+        - id: "Maven:ch.qos.reload4j:reload4j:1.2.22"
+        - id: "Maven:org.slf4j:slf4j-api:2.0.7"
+  - name: "test"
+    dependencies:
+    - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+    - id: "Maven:com.fasterxml.jackson.module:jackson-module-scala_2.13:2.15.0"
+      dependencies:
+      - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+        dependencies:
+        - id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+        - id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+      - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "Maven:org.scalameta:munit_2.13:1.0.0"
+      dependencies:
+      - id: "Maven:junit:junit:4.13.2"
+        dependencies:
+        - id: "Maven:org.hamcrest:hamcrest-core:1.3"
+      - id: "Maven:org.scala-lang:scala-library:2.13.16"
+      - id: "Maven:org.scalameta:junit-interface:1.0.0"
+        dependencies:
+        - id: "Maven:junit:junit:4.13.2"
+          dependencies:
+          - id: "Maven:org.hamcrest:hamcrest-core:1.3"
+        - id: "Maven:org.scala-sbt:test-interface:1.0"
+      - id: "Maven:org.scalameta:munit-diff_2.13:1.0.0"
+        dependencies:
+        - id: "Maven:org.scala-lang:scala-library:2.13.16"
+    - id: "Maven:org.slf4j:slf4j-log4j12:2.0.9"
+      dependencies:
+      - id: "Maven:org.slf4j:slf4j-reload4j:2.0.9"
+        dependencies:
+        - id: "Maven:ch.qos.reload4j:reload4j:1.2.22"
+        - id: "Maven:org.slf4j:slf4j-api:2.0.7"
+- id: "SBT:org.ossreviewtoolkit:root_2.13:1.0.0"
+  definition_file_path: "plugins/package-managers/sbt/src/funTest/assets/projects/synthetic/multi-module-sbt1/build.sbt"
+  declared_licenses: []
+  declared_licenses_processed: {}
+  vcs:
+    type: ""
+    url: ""
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "<REPLACE_VCS_PROCESSED_URL>"
+    revision: "<REPLACE_VCS_REVISION>"
+    path: "plugins/package-managers/sbt/src/funTest/assets/projects/synthetic/multi-module-sbt1"
+  description: "root"
+  homepage_url: ""
+  scopes:
+  - name: "compile"
+    dependencies:
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+  - name: "runtime"
+    dependencies:
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+  - name: "test"
+    dependencies:
+    - id: "Maven:org.scala-lang:scala-library:2.13.16"
+packages:
+- id: "Maven:ch.qos.reload4j:reload4j:1.2.22"
+  purl: "pkg:maven/ch.qos.reload4j/reload4j@1.2.22"
+  authors:
+  - "Anders Kristensen"
+  - "Ceki Gulcu"
+  - "Christian Grobmeier"
+  - "Curtis William Arnold"
+  - "Elias Nathan Ross"
+  - "Gary D. Gregory"
+  - "Jacob Kjome"
+  - "Jim Moore"
+  - "Jon Scott Stevens"
+  - "Mark Wayne Womack"
+  - "Mathias Bogaert"
+  - "Oliver Bburn"
+  - "Paul Glezen"
+  - "Paul Jeffrey Smith"
+  - "Pier Fumagalli"
+  - "QOS.CH Sarl (Switzerland)"
+  - "Ralph Goers"
+  - "Scott Deboy"
+  - "Yoav Shapira"
+  - "bradm"
+  declared_licenses:
+  - "The Apache Software License, Version 2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+    mapped:
+      The Apache Software License, Version 2.0: "Apache-2.0"
+  description: "Reload4j revives EOLed log4j 1.x"
+  homepage_url: "https://reload4j.qos.ch"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/ch/qos/reload4j/reload4j/1.2.22/reload4j-1.2.22.jar"
+    hash:
+      value: "f9d9e55d1072d7a697d2bf06e1847e93635a7cf9"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/ch/qos/reload4j/reload4j/1.2.22/reload4j-1.2.22-sources.jar"
+    hash:
+      value: "6e109f68f55e270bebbd0c9ab098977bad6c2bb4"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/qos-ch/reload4j.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/qos-ch/reload4j.git"
+    revision: ""
+    path: ""
+- id: "Maven:com.fasterxml.jackson.core:jackson-annotations:2.15.0"
+  purl: "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.0"
+  authors:
+  - "FasterXML"
+  - "Tatu Saloranta"
+  declared_licenses:
+  - "The Apache Software License, Version 2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+    mapped:
+      The Apache Software License, Version 2.0: "Apache-2.0"
+  description: "Core annotations used for value types, used by Jackson data binding\
+    \ package."
+  homepage_url: "https://github.com/FasterXML/jackson"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.15.0/jackson-annotations-2.15.0.jar"
+    hash:
+      value: "89b0fd554928425a776a6e97ed010034312af21d"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.15.0/jackson-annotations-2.15.0-sources.jar"
+    hash:
+      value: "3df2195dd756f05fbce5bd74cdf63882f80c5fa3"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "git@github.com:FasterXML/jackson-annotations.git"
+    revision: "jackson-annotations-2.15.0"
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "ssh://git@github.com/FasterXML/jackson-annotations.git"
+    revision: "jackson-annotations-2.15.0"
+    path: ""
+- id: "Maven:com.fasterxml.jackson.core:jackson-core:2.15.0"
+  purl: "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.0"
+  authors:
+  - "FasterXML"
+  - "Tatu Saloranta"
+  declared_licenses:
+  - "The Apache Software License, Version 2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+    mapped:
+      The Apache Software License, Version 2.0: "Apache-2.0"
+  description: "Core Jackson processing abstractions (aka Streaming API), implementation\
+    \ for JSON"
+  homepage_url: "https://github.com/FasterXML/jackson-core"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.15.0/jackson-core-2.15.0.jar"
+    hash:
+      value: "12f334a1dc9c6d2854c43ae314024dde8b3ad572"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.15.0/jackson-core-2.15.0-sources.jar"
+    hash:
+      value: "bdb32ee01a398cc68dd3cfa5db8d204e29c17422"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "git@github.com:FasterXML/jackson-core.git"
+    revision: "jackson-core-2.15.0"
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "ssh://git@github.com/FasterXML/jackson-core.git"
+    revision: "jackson-core-2.15.0"
+    path: ""
+- id: "Maven:com.fasterxml.jackson.core:jackson-databind:2.15.0"
+  purl: "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.0"
+  authors:
+  - "FasterXML"
+  - "Tatu Saloranta"
+  declared_licenses:
+  - "The Apache Software License, Version 2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+    mapped:
+      The Apache Software License, Version 2.0: "Apache-2.0"
+  description: "General data-binding functionality for Jackson: works on core streaming\
+    \ API"
+  homepage_url: "https://github.com/FasterXML/jackson"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.15.0/jackson-databind-2.15.0.jar"
+    hash:
+      value: "0d41caa3a4e9f85382702a059a65c512f85ac230"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.15.0/jackson-databind-2.15.0-sources.jar"
+    hash:
+      value: "4c8ccbba5d75af5539fcb2fd580864f04015c53f"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "git@github.com:FasterXML/jackson-databind.git"
+    revision: "jackson-databind-2.15.0"
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "ssh://git@github.com/FasterXML/jackson-databind.git"
+    revision: "jackson-databind-2.15.0"
+    path: ""
+- id: "Maven:com.fasterxml.jackson.module:jackson-module-scala_2.13:2.15.0"
+  purl: "pkg:maven/com.fasterxml.jackson.module/jackson-module-scala_2.13@2.15.0"
+  authors:
+  - "Christopher Currie"
+  - "Morten Kjetland"
+  - "PJ Fanning"
+  - "Tatu Saloranta"
+  - "com.fasterxml.jackson.module"
+  declared_licenses:
+  - "The Apache Software License, Version 2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+    mapped:
+      The Apache Software License, Version 2.0: "Apache-2.0"
+  description: "jackson-module-scala"
+  homepage_url: "https://github.com/FasterXML/jackson-module-scala"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.15.0/jackson-module-scala_2.13-2.15.0.jar"
+    hash:
+      value: "96ec6c89c9d2a5177637d8093e4cb54f2fe358bf"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.15.0/jackson-module-scala_2.13-2.15.0-sources.jar"
+    hash:
+      value: "bb42e2fe618cf395291a01e45b8493062b04dd7c"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/FasterXML/jackson-module-scala.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/FasterXML/jackson-module-scala.git"
+    revision: ""
+    path: ""
+- id: "Maven:com.typesafe:config:1.4.3"
+  purl: "pkg:maven/com.typesafe/config@1.4.3"
+  authors:
+  - "Havoc Pennington"
+  - "com.typesafe"
+  declared_licenses:
+  - "Apache-2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+  description: "configuration library for JVM languages using HOCON files"
+  homepage_url: "https://github.com/lightbend/config"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/com/typesafe/config/1.4.3/config-1.4.3.jar"
+    hash:
+      value: "b57e0fbdc7270d8ea59c1ba367457a5cc7ba0e98"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/com/typesafe/config/1.4.3/config-1.4.3-sources.jar"
+    hash:
+      value: "ef4089a5c087855c6b6160c0d93e980b08fd9bc4"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/lightbend/config.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/lightbend/config.git"
+    revision: ""
+    path: ""
+- id: "Maven:javax.servlet:javax.servlet-api:4.0.1"
+  purl: "pkg:maven/javax.servlet/javax.servlet-api@4.0.1"
+  authors:
+  - "GlassFish Community"
+  - "Oracle"
+  declared_licenses:
+  - "CDDL + GPLv2 with classpath exception"
+  declared_licenses_processed:
+    spdx_expression: "CDDL-1.0 OR GPL-2.0-only WITH Classpath-exception-2.0"
+    mapped:
+      CDDL + GPLv2 with classpath exception: "CDDL-1.0 OR GPL-2.0-only WITH Classpath-exception-2.0"
+  description: "Java.net - The Source for Java Technology Collaboration"
+  homepage_url: "https://javaee.github.io/servlet-spec/"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/javax/servlet/javax.servlet-api/4.0.1/javax.servlet-api-4.0.1.jar"
+    hash:
+      value: "a27082684a2ff0bf397666c3943496c44541d1ca"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/javax/servlet/javax.servlet-api/4.0.1/javax.servlet-api-4.0.1-sources.jar"
+    hash:
+      value: "49a9da44db6e6b5f44ce15ddfcfe2b6666151b25"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/javaee/servlet-spec.git"
+    revision: "4.0.1"
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/javaee/servlet-spec.git"
+    revision: "4.0.1"
+    path: ""
+- id: "Maven:junit:junit:4.13.2"
+  purl: "pkg:maven/junit/junit@4.13.2"
+  authors:
+  - "David Saff"
+  - "JUnit"
+  - "Kevin Cooney"
+  - "Marc Philipp"
+  - "Stefan Birkner"
+  declared_licenses:
+  - "Eclipse Public License 1.0"
+  declared_licenses_processed:
+    spdx_expression: "EPL-1.0"
+    mapped:
+      Eclipse Public License 1.0: "EPL-1.0"
+  description: "JUnit is a unit testing framework for Java, created by Erich Gamma\
+    \ and Kent Beck."
+  homepage_url: "http://junit.org"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar"
+    hash:
+      value: "8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/junit/junit/4.13.2/junit-4.13.2-sources.jar"
+    hash:
+      value: "33987872a811fe4d4001ed494b07854822257f42"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "git://github.com/junit-team/junit4.git"
+    revision: "r4.13.2"
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/junit-team/junit4.git"
+    revision: "r4.13.2"
+    path: ""
+- id: "Maven:org.hamcrest:hamcrest-core:1.3"
+  purl: "pkg:maven/org.hamcrest/hamcrest-core@1.3"
+  authors:
+  - "Joe Walnes"
+  - "Nat Pryce"
+  - "Neil Dunn"
+  - "Steve Freeman"
+  - "Tom Denley"
+  declared_licenses:
+  - "New BSD License"
+  declared_licenses_processed:
+    spdx_expression: "BSD-3-Clause"
+    mapped:
+      New BSD License: "BSD-3-Clause"
+  description: "This is the core API of hamcrest matcher framework to be used by third-party\
+    \ framework providers. This includes the a foundation set of matcher implementations\
+    \ for common operations."
+  homepage_url: "https://github.com/hamcrest/JavaHamcrest/hamcrest-core"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar"
+    hash:
+      value: "42a25dc3219429f0e5d060061f71acb49bf010a0"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3-sources.jar"
+    hash:
+      value: "1dc37250fbc78e23a65a67fbbaf71d2e9cbc3c0b"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "git@github.com:hamcrest/JavaHamcrest.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "ssh://git@github.com/hamcrest/JavaHamcrest.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.scala-lang:scala-library:2.13.16"
+  purl: "pkg:maven/org.scala-lang/scala-library@2.13.16"
+  authors:
+  - "LAMP/EPFL"
+  - "Lightbend, Inc. dba Akka"
+  declared_licenses:
+  - "Apache-2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+  description: "Standard library for the Scala Programming Language"
+  homepage_url: "https://www.scala-lang.org/"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.16/scala-library-2.13.16.jar"
+    hash:
+      value: "9e064d9304904fd7b6bd2b55a9e601b8c1c9006e"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.16/scala-library-2.13.16-sources.jar"
+    hash:
+      value: "643e7f6d56585a700964cbdb86520929dadc8ac4"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "git://github.com/scala/scala.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/scala/scala.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.scala-sbt:test-interface:1.0"
+  purl: "pkg:maven/org.scala-sbt/test-interface@1.0"
+  authors:
+  - "Bill Venners"
+  - "Chua Chee Seng"
+  - "Josh Cough"
+  - "Mark Harrah"
+  - "org.scala-sbt"
+  declared_licenses:
+  - "BSD"
+  declared_licenses_processed:
+    spdx_expression: "BSD-3-Clause"
+    mapped:
+      BSD: "BSD-3-Clause"
+  description: "Uniform test interface to Scala/Java test frameworks (specs, ScalaCheck,\
+    \ ScalaTest, JUnit and other)"
+  homepage_url: "http://www.scala-sbt.org"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/scala-sbt/test-interface/1.0/test-interface-1.0.jar"
+    hash:
+      value: "0a3f14d010c4cb32071f863d97291df31603b521"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/scala-sbt/test-interface/1.0/test-interface-1.0-sources.jar"
+    hash:
+      value: "d44b23e9e3419ad0e00b91bba764a48d43075000"
+      algorithm: "SHA-1"
+  vcs:
+    type: ""
+    url: ""
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/sbt/test-interface.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.scalameta:junit-interface:1.0.0"
+  purl: "pkg:maven/org.scalameta/junit-interface@1.0.0"
+  authors:
+  - "org.scalameta"
+  - "Ólafur Páll Geirsson"
+  declared_licenses:
+  - "Apache-2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+  description: "A Java implementation of sbt's test interface for JUnit 4"
+  homepage_url: "https://github.com/scalameta/munit"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/scalameta/junit-interface/1.0.0/junit-interface-1.0.0.jar"
+    hash:
+      value: "c73a38bacf36646f64ef10911e54e7aff9fd7ccb"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/scalameta/junit-interface/1.0.0/junit-interface-1.0.0-sources.jar"
+    hash:
+      value: "9c4c4794b16ce988b039924da89c7a0e035bf4b0"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/scalameta/munit.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/scalameta/munit.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.scalameta:munit-diff_2.13:1.0.0"
+  purl: "pkg:maven/org.scalameta/munit-diff_2.13@1.0.0"
+  authors:
+  - "org.scalameta"
+  - "Ólafur Páll Geirsson"
+  declared_licenses:
+  - "Apache-2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+  description: "munitDiff"
+  homepage_url: "https://github.com/scalameta/munit"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/scalameta/munit-diff_2.13/1.0.0/munit-diff_2.13-1.0.0.jar"
+    hash:
+      value: "144c04e0996b279168a87b43836e5c8e7eb7e476"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/scalameta/munit-diff_2.13/1.0.0/munit-diff_2.13-1.0.0-sources.jar"
+    hash:
+      value: "994051eb4eabb9e7a4c446f7eaa23c6bed80fe43"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/scalameta/munit.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/scalameta/munit.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.scalameta:munit_2.13:1.0.0"
+  purl: "pkg:maven/org.scalameta/munit_2.13@1.0.0"
+  authors:
+  - "org.scalameta"
+  - "Ólafur Páll Geirsson"
+  declared_licenses:
+  - "Apache-2.0"
+  declared_licenses_processed:
+    spdx_expression: "Apache-2.0"
+  description: "munit"
+  homepage_url: "https://github.com/scalameta/munit"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/scalameta/munit_2.13/1.0.0/munit_2.13-1.0.0.jar"
+    hash:
+      value: "55bcac0b08eb8ceb243d6ff5e327c726d42e0608"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/scalameta/munit_2.13/1.0.0/munit_2.13-1.0.0-sources.jar"
+    hash:
+      value: "2cb2d1178527c0aa4da5b53b1b98c2d3231edb56"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/scalameta/munit.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/scalameta/munit.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.slf4j:slf4j-api:2.0.7"
+  purl: "pkg:maven/org.slf4j/slf4j-api@2.0.7"
+  authors:
+  - "Ceki Gulcu"
+  - "QOS.ch"
+  declared_licenses:
+  - "MIT License"
+  declared_licenses_processed:
+    spdx_expression: "MIT"
+    mapped:
+      MIT License: "MIT"
+  description: "The slf4j API"
+  homepage_url: "http://www.slf4j.org"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar"
+    hash:
+      value: "41eb7184ea9d556f23e18b5cb99cad1f8581fc00"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7-sources.jar"
+    hash:
+      value: "f887f95694cd20d51a062446b6e3d09dd02d98ff"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.slf4j:slf4j-api:2.0.9"
+  purl: "pkg:maven/org.slf4j/slf4j-api@2.0.9"
+  authors:
+  - "Ceki Gulcu"
+  - "QOS.ch"
+  declared_licenses:
+  - "MIT License"
+  declared_licenses_processed:
+    spdx_expression: "MIT"
+    mapped:
+      MIT License: "MIT"
+  description: "The slf4j API"
+  homepage_url: "http://www.slf4j.org"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar"
+    hash:
+      value: "7cf2726fdcfbc8610f9a71fb3ed639871f315340"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9-sources.jar"
+    hash:
+      value: "97e46b94d70f47892145e09d685461245584d596"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
+- id: "Maven:org.slf4j:slf4j-log4j12:2.0.9"
+  purl: "pkg:maven/org.slf4j/slf4j-log4j12@2.0.9"
+  authors:
+  - "Ceki Gulcu"
+  - "QOS.ch"
+  declared_licenses:
+  - "MIT License"
+  declared_licenses_processed:
+    spdx_expression: "MIT"
+    mapped:
+      MIT License: "MIT"
+  description: "SLF4J LOG4J-12 relocated to slf4j-reload4j"
+  homepage_url: "http://www.slf4j.org"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-log4j12/2.0.9/slf4j-log4j12-2.0.9.pom"
+    hash:
+      value: "ca7089fe08fa82c158ad076f24a2cfe1cd080fd8"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-log4j12/2.0.9/slf4j-log4j12-2.0.9.pom"
+    hash:
+      value: "ca7089fe08fa82c158ad076f24a2cfe1cd080fd8"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
+  is_metadata_only: true
+- id: "Maven:org.slf4j:slf4j-reload4j:2.0.9"
+  purl: "pkg:maven/org.slf4j/slf4j-reload4j@2.0.9"
+  authors:
+  - "Ceki Gulcu"
+  - "QOS.ch"
+  declared_licenses:
+  - "MIT License"
+  declared_licenses_processed:
+    spdx_expression: "MIT"
+    mapped:
+      MIT License: "MIT"
+  description: "SLF4J Reload4j Provider"
+  homepage_url: "http://reload4j.qos.ch"
+  binary_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-reload4j/2.0.9/slf4j-reload4j-2.0.9.jar"
+    hash:
+      value: "dcd3f851b93d7ddc5a5e409a8f3b1254599011fc"
+      algorithm: "SHA-1"
+  source_artifact:
+    url: "https://repo1.maven.org/maven2/org/slf4j/slf4j-reload4j/2.0.9/slf4j-reload4j-2.0.9-sources.jar"
+    hash:
+      value: "e087f7c19cebc14536b054877016fd4099094cb5"
+      algorithm: "SHA-1"
+  vcs:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
+  vcs_processed:
+    type: "Git"
+    url: "https://github.com/qos-ch/slf4j.git"
+    revision: ""
+    path: ""
