@@ -20,15 +20,24 @@
 plugins {
     // Apply precompiled plugins.
     id("ort-plugin-conventions")
+
+    // Apply third-party plugins.
+    alias(libs.plugins.kotlinSerialization)
 }
 
 dependencies {
     api(projects.analyzer)
     api(projects.model)
 
+    implementation(projects.downloader)
     implementation(projects.plugins.packageManagers.mavenPackageManager)
     implementation(projects.utils.commonUtils)
     implementation(projects.utils.ortUtils)
+    implementation(libs.kotlinx.serialization.core)
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.maven.core)
+    implementation(libs.maven.model)
+    implementation(libs.maven.resolver.api)
     implementation(libs.semver4j)
 
     funTestImplementation(testFixtures(projects.analyzer))

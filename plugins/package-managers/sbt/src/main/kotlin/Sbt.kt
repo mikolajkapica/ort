@@ -45,7 +45,7 @@ import org.ossreviewtoolkit.utils.common.withoutPrefix
 import org.semver4j.range.RangeList
 import org.semver4j.range.RangeListFactory
 
-private const val PROJECT_TYPE = "SBT"
+internal const val PROJECT_TYPE = "SBT"
 
 internal object SbtCommand : CommandLineTool {
     override fun command(workingDir: File?) = if (Os.isWindows) "sbt.bat" else "sbt"

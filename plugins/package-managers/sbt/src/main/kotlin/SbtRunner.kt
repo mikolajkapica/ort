@@ -86,6 +86,6 @@ private val DEFAULT_SBT_OPTIONS = listOfNotNull(
 
     // Set the correct user home dorectory in some Docker scenarios.
     "-Duser.home=${Os.userHomeDirectory}"
-).map {
-    if (Os.isWindows) "\"$it\"" else it
-}
+).map(::quoteOnWindows)
+
+internal fun quoteOnWindows(arg: String) = if (Os.isWindows) "\"$arg\"" else arg
